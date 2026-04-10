@@ -1,0 +1,49 @@
+body{
+    background-color: rgb(233, 201, 193);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card{
+    background-color: rgb(242, 218, 198);
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 8px 16px ;
+}
+
+.profile-img{
+    width: 300px;
+    border-radius: 20%;
+}
+
+.title{
+    color: gray;
+    font-size: 18px;
+}
+
+h1{
+    color: rgb(194, 85, 85);
+}
+
+p{
+    font-size: 12px;
+}
+
+button{
+    background-color: rgb(194, 85, 85);
+    color: whitesmoke;
+    border: none;
+    padding: 5px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: red;
+}
